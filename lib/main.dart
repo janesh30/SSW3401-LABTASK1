@@ -139,7 +139,7 @@ class _GeoTagCameraScreenState extends State<GeoTagCameraScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("SSW3401 Geo-Tag Camera"),
+        title: const Text("GPS Tag Camera"),
         backgroundColor: Colors.indigo,
         foregroundColor: Colors.white,
       ),
