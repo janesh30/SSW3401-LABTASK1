@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "195098151365",
+    "project_id": "ssw3401-lab-task-1",
+    "storage_bucket": "ssw3401-lab-task-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195098151365:android:86d868551514e7a63863ac",
+        "android_client_info": {
+          "package_name": "com.example.ssw3401_labtask_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz2U73flR2rSCrE8krDVdebJ4kxwohOao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
